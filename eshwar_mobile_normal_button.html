@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
+<meta name="description" content="Eshwar Chitte - Founder of R-Herbal Tea. Premium organic herbal wellness.">
+<meta name="keywords" content="Eshwar Chitte, R-Herbal Tea, herbal tea, organic wellness">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>R-Herbal Tea - Eshwar Chitte</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+
+:root {
+  --ruby:#B5302A;
+  --ruby-soft:#E8645A;
+  --ruby-pale:#FDF0EF;
+  --navy:#1B3560;
+  --navy-mid:#2655A0;
+  --black:#18181B;
+  --charcoal:#1C1C1E;
+  --slate:#4A5568;
+  --ivory:#FAF8F5;
+  --white:#FFFFFF;
+  --forest:#1A4736;
+}
+
+html {scroll-behavior:smooth;}
+
+body {
+  font-family:'DM Sans',sans-serif;
+  background:var(--ivory);
+  color:var(--charcoal);
+  line-height:1.6;
+  margin:0;
+  padding:0;
+  width:100%;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+/* MOBILE ONLY */
+@media (min-width: 769px) {
+  body::before {
+    content: 'Please view this on your mobile phone for the best experience';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--black);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 24px;
+    padding: 20px;
+    z-index: 9999;
+    line-height: 1.6;
+  }
+  main { display: none; }
+}
+
+main { width: 100%; }
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, var(--black) 0%, var(--navy) 100%);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  margin-bottom: 0;
+  border-radius: 0 0 20px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content:'';
+  position:absolute;
+  top:-100px;
+  right:-50px;
+  width:250px;
+  height:250px;
+  background:rgba(181,48,42,0.15);
+  border-radius:50%;
+  z-index:0;
+}
+
+.hero-content { position:relative; z-index:1; }
+
+.hero-avatar {
+  width:100px;
+  height:100px;
+  border-radius:50%;
+  background:linear-gradient(135deg, var(--ruby) 0%, var(--ruby-soft) 100%);
+  margin:0 auto 16px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:60px;
+  box-shadow:0 8px 24px rgba(181,48,42,0.3);
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:8px;
+}
+
+.hero .title {
+  font-size:16px;
+  opacity:0.85;
+  margin-bottom:12px;
+  color:var(--ruby-soft);
+}
+
+.hero .tagline {
+  font-size:13px;
+  line-height:1.6;
+  opacity:0.95;
+}
+
+/* CONTAINER */
+.container { width:100%; padding:0; }
+
+/* SECTION */
+.section {
+  background:var(--white);
+  padding:20px;
+  margin-bottom:12px;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.section:last-child { border-bottom:none; }
+
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:20px;
+  color:var(--black);
+  font-weight:700;
+  margin-bottom:16px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.section-icon { font-size:24px; }
+
+.story-text {
+  font-size:13px;
+  line-height:1.7;
+  color:var(--slate);
+  margin-bottom:12px;
+}
+
+.story-text strong { color:var(--charcoal); font-weight:600; }
+
+/* WHO AM I BOX */
+.who-am-i-box {
+  background:linear-gradient(135deg, var(--black) 0%, var(--navy) 100%);
+  color:white;
+  border-radius:12px;
+  padding:16px;
+  margin:12px 0;
+}
+
+.who-am-i-box h3 {
+  font-family:'Playfair Display',serif;
+  font-size:16px;
+  font-weight:700;
+  margin-bottom:12px;
+  color:var(--ruby-soft);
+}
+
+.who-am-i-box p {
+  font-size:12px;
+  line-height:1.7;
+  margin-bottom:10px;
+  opacity:0.95;
+}
+
+.who-am-i-box p:last-child { margin-bottom:0; }
+
+.who-am-i-box strong { color:var(--ruby-soft); }
+
+/* WHY SECTION */
+.why-section {
+  background:linear-gradient(135deg, var(--ruby-pale) 0%, var(--white) 100%);
+  border:2px solid var(--ruby);
+  border-radius:12px;
+  padding:16px;
+  margin:12px 0;
+}
+
+.why-section h3 {
+  font-family:'Playfair Display',serif;
+  font-size:18px;
+  color:var(--ruby);
+  font-weight:700;
+  margin-bottom:12px;
+}
+
+.why-list { display:grid; grid-template-columns:1fr; gap:10px; margin:12px 0; }
+
+.why-item {
+  background:var(--white);
+  border-left:4px solid var(--ruby);
+  padding:12px;
+  border-radius:4px;
+}
+
+.why-item h4 {
+  font-size:12px;
+  font-weight:700;
+  color:var(--charcoal);
+  margin-bottom:4px;
+}
+
+.why-item p {
+  font-size:11px;
+  color:var(--slate);
+}
+
+/* PROBLEMS GRID */
+.problems-grid { display:grid; grid-template-columns:1fr; gap:10px; margin:12px 0; }
+
+.problem-item {
+  background:var(--white);
+  border:2px solid var(--ruby);
+  border-radius:8px;
+  padding:12px;
+}
+
+.problem-item .icon { font-size:32px; margin-bottom:8px; }
+
+.problem-item h3 {
+  font-size:13px;
+  font-weight:700;
+  color:var(--ruby);
+  margin-bottom:6px;
+}
+
+.problem-item p {
+  font-size:11px;
+  color:var(--slate);
+  line-height:1.6;
+}
+
+/* PARENT CARDS */
+.parent-grid { display:grid; grid-template-columns:1fr; gap:12px; margin:12px 0; }
+
+.parent-card {
+  border-radius:8px;
+  padding:16px;
+  border:2px solid;
+}
+
+.father-card {
+  border-color:var(--navy);
+  background:linear-gradient(135deg, rgba(27,53,96,0.08) 0%, rgba(27,53,96,0.02) 100%);
+}
+
+.mother-card {
+  border-color:var(--ruby-soft);
+  background:linear-gradient(135deg, var(--ruby-pale) 0%, rgba(181,48,42,0.02) 100%);
+}
+
+.parent-card .icon { font-size:40px; margin-bottom:8px; }
+
+.parent-card h3 {
+  font-size:14px;
+  font-weight:700;
+  color:var(--charcoal);
+  margin-bottom:8px;
+}
+
+.parent-card .problem {
+  font-size:11px;
+  color:var(--slate);
+  margin-bottom:10px;
+  padding-bottom:8px;
+  border-bottom:1px solid rgba(0,0,0,0.1);
+}
+
+.parent-card .solution {
+  font-size:12px;
+  font-weight:600;
+  color:var(--charcoal);
+  line-height:1.6;
+}
+
+.parent-card .results {
+  font-size:11px;
+  color:var(--forest);
+  margin-top:6px;
+  font-weight:500;
+}
+
+/* TIMELINE */
+.timeline { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:12px 0; }
+
+.timeline-item {
+  background:var(--ivory);
+  border:2px solid var(--ruby);
+  border-radius:8px;
+  padding:10px;
+  text-align:center;
+}
+
+.timeline-icon { font-size:32px; margin-bottom:6px; }
+
+.timeline-item h4 {
+  font-size:10px;
+  font-weight:700;
+  color:var(--charcoal);
+  margin:0 0 4px;
+  text-transform:uppercase;
+  letter-spacing:0.3px;
+}
+
+.timeline-item p {
+  font-size:9px;
+  color:var(--slate);
+  margin:0;
+  line-height:1.4;
+}
+
+/* STATS */
+.stats-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:12px 0; }
+
+.stat-card {
+  background:linear-gradient(135deg, var(--black) 0%, var(--navy) 100%);
+  color:white;
+  border-radius:8px;
+  padding:12px;
+  text-align:center;
+}
+
+.stat-card .big {
+  font-family:'Playfair Display',serif;
+  font-size:24px;
+  font-weight:900;
+  margin-bottom:4px;
+}
+
+.stat-card .label { font-size:10px; opacity:0.85; }
+
+/* COLOR PHILOSOPHY */
+.color-intro {
+  background:linear-gradient(135deg, var(--black) 0%, var(--navy) 100%);
+  color:white;
+  border-radius:8px;
+  padding:12px;
+  margin:12px 0;
+}
+
+.color-intro p {
+  font-size:12px;
+  line-height:1.7;
+  margin:0;
+}
+
+.color-grid { display:grid; grid-template-columns:1fr; gap:10px; margin:12px 0; }
+
+.color-card {
+  border-radius:8px;
+  padding:12px;
+  border:2px solid;
+  text-align:center;
+}
+
+.color-card.ruby { background:var(--ruby-pale); border-color:var(--ruby); }
+
+.color-card.navy {
+  background:linear-gradient(135deg, rgba(27,53,96,0.1) 0%, rgba(27,53,96,0.05) 100%);
+  border-color:var(--navy);
+}
+
+.color-card.black {
+  background:#2C2C2C;
+  color:white;
+  border-color:var(--black);
+}
+
+.color-card .color-swatch {
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  margin:0 auto 8px;
+  border:2px solid rgba(0,0,0,0.1);
+}
+
+.color-card.ruby .color-swatch { background:var(--ruby); }
+.color-card.navy .color-swatch { background:var(--navy); }
+.color-card.black .color-swatch { background:var(--white); }
+
+.color-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:14px;
+  font-weight:700;
+  margin-bottom:6px;
+}
+
+.color-card.black h3 { color:white; }
+
+.color-card p {
+  font-size:11px;
+  line-height:1.5;
+}
+
+.color-card.black p { color:#ddd; }
+
+/* PRODUCTS */
+.products-grid { display:grid; grid-template-columns:1fr; gap:10px; margin:12px 0; }
+
+.product-card {
+  background:var(--white);
+  border:2px solid var(--ruby);
+  border-radius:8px;
+  padding:12px;
+  text-align:center;
+}
+
+.product-emoji { font-size:48px; margin-bottom:8px; }
+
+.product-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:14px;
+  color:var(--charcoal);
+  font-weight:700;
+  margin-bottom:6px;
+}
+
+.product-desc {
+  font-size:11px;
+  color:var(--slate);
+  line-height:1.5;
+  margin-bottom:8px;
+}
+
+.product-benefits {
+  font-size:11px;
+  color:var(--ruby);
+  font-weight:600;
+}
+
+/* CREDIBILITY */
+.credibility {
+  background:linear-gradient(135deg, rgba(76,175,128,0.1) 0%, rgba(26,71,54,0.05) 100%);
+  border:2px solid var(--forest);
+  border-radius:8px;
+  padding:12px;
+  margin:12px 0;
+}
+
+.credibility h4 {
+  color:var(--forest);
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:0.5px;
+  margin-bottom:10px;
+  font-weight:700;
+}
+
+.credibility ul {
+  list-style:none;
+  padding:0;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:8px;
+}
+
+.credibility li {
+  padding:6px 0 6px 20px;
+  position:relative;
+  font-size:11px;
+  color:var(--slate);
+}
+
+.credibility li::before {
+  content:'✓';
+  position:absolute;
+  left:0;
+  color:var(--forest);
+  font-weight:700;
+  font-size:14px;
+}
+
+/* CTA BUTTON */
+.cta-box {
+  background:linear-gradient(135deg, var(--black) 0%, var(--navy) 100%);
+  color:white;
+  border-radius:12px;
+  padding:20px;
+  text-align:center;
+  margin:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.cta-box h3 {
+  font-family:'Playfair Display',serif;
+  font-size:16px;
+  font-weight:700;
+  margin-bottom:8px;
+}
+
+.cta-box p {
+  font-size:12px;
+  margin-bottom:14px;
+  line-height:1.5;
+  opacity:0.95;
+}
+
+.cta-button {
+  display:block;
+  width:100%;
+  background:var(--ruby);
+  color:white;
+  padding:16px;
+  border-radius:50px;
+  font-weight:700;
+  text-decoration:none;
+  border:none;
+  font-size:14px;
+  cursor:pointer;
+  transition:all 0.3s ease;
+  box-shadow:0 4px 12px rgba(181,48,42,0.3);
+  text-align:center;
+  -webkit-appearance:none;
+  appearance:none;
+  touch-action:manipulation;
+}
+
+.cta-button:active {
+  background:var(--ruby-soft);
+  transform:scale(0.98);
+  box-shadow:0 2px 8px rgba(181,48,42,0.2);
+}
+
+.cta-button:hover {
+  background:var(--ruby-soft);
+  box-shadow:0 6px 16px rgba(181,48,42,0.4);
+}
+
+/* CONTACT */
+.contact {
+  background:var(--white);
+  border-top:1px solid rgba(0,0,0,0.08);
+  padding:20px;
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.contact h3 {
+  font-family:'Playfair Display',serif;
+  font-size:18px;
+  color:var(--charcoal);
+  margin-bottom:14px;
+}
+
+.contact-flex {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.contact-item {
+  font-size:12px;
+}
+
+.contact-item a {
+  color:var(--ruby);
+  text-decoration:none;
+  font-weight:600;
+}
+
+.contact-item a:active {
+  opacity:0.7;
+}
+
+/* FOOTER */
+footer {
+  text-align:center;
+  padding:20px;
+  color:var(--slate);
+  font-size:11px;
+  border-top:1px solid rgba(0,0,0,0.08);
+}
+
+footer p { margin:6px 0; }
+
+/* MOBILE OPTIMIZATIONS */
+input, button, textarea, select {
+  font-size:16px;
+  -webkit-appearance:none;
+  appearance:none;
+}
+
+a { -webkit-tap-highlight-color:rgba(0,0,0,0.1); }
+
+body { -webkit-text-size-adjust:100%; }
+</style>
+</head>
+<body>
+
+<main>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <div class="hero-avatar">🌿</div>
+    <h1>Eshwar Chitte</h1>
+    <div class="title">Founder, R-Herbal Tea</div>
+    <p class="tagline">Premium organic wellness. Created from love for my family. Experience the finest herbal tea.</p>
+  </div>
+</div>
+
+<!-- WHO AM I -->
+<div class="section">
+  <div class="section-title">
+    <span class="section-icon">👤</span>
+    Who I Am
+  </div>
+  <div class="who-am-i-box">
+    <h3>Eshwar Chitte</h3>
+    <p>I'm a wellness researcher from Hyderabad. I'm not a pharmacist or doctor — I'm someone who cares deeply about natural health.</p>
+    <p>For years, I watched my parents suffer. That frustrated me. So I researched. I studied. I created.</p>
+    <p><strong>Real health comes from nature, patience, and genuine care.</strong></p>
+  </div>
+</div>
+
+<!-- WHY I CREATED THIS -->
+<div class="section">
+  <div class="section-title">
+    <span class="section-icon">💚</span>
+    Why I Created R-Herbal Tea
+  </div>
+  <div class="why-section">
+    <h3>4 Simple Reasons</h3>
+    <div class="why-list">
+      <div class="why-item">
+        <h4>❤️ For My Family</h4>
+        <p>They suffered. I researched. I created. Now they're healthy.</p>
+      </div>
+      <div class="why-item">
+        <h4>🌿 For Nature</h4>
+        <p>Synthetic solutions hurt. Natural healing heals.</p>
+      </div>
+      <div class="why-item">
+        <h4>💚 For You</h4>
+        <p>If it helped my parents, it can help you.</p>
+      </div>
+      <div class="why-item">
+        <h4>🎯 For Integrity</h4>
+        <p>No false claims. Real tea. Real results.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAJOR PROBLEMS -->
+<div class="section">
+  <div class="section-title">
+    <span class="section-icon">🎯</span>
+    Problems We Solve
+  </div>
+  <div class="problems-grid">
+    <div class="problem-item">
+      <div class="icon">🔴</div>
+      <h3>Digestive Issues</h3>
+      <p>Weak metabolism, low energy, poor digestion. We strengthen naturally.</p>
+    </div>
+    <div class="problem-item">
+      <div class="icon">💙</div>
+      <h3>Hormonal Imbalance</h3>
+      <p>Mood swings, energy loss. We restore balance naturally.</p>
+    </div>
+    <div class="problem-item">
+      <div class="icon">⚡</div>
+      <h3>Lack of Energy</h3>
+      <p>Constant fatigue. We return your natural vitality.</p>
+    </div>
+    <div class="problem-item">
+      <div class="icon">🌱</div>
+      <h3>Chemical Dependency</h3>
+      <p>Tired of additives. We offer 100% pure organic.</p>
+    </div>
+  </div>
+</div>
+
+<!-- MY PARENTS' PROOF -->
+<div class="section">
+  <div class="section-title">
+    <span class="section-icon">❤️</span>
+    Proof: My Parents' Story
+  </div>
+  <div class="parent-grid">
+    <div class="parent-card father-card">
+      <div class="icon">👨‍🦱</div>
+      <h3>My Father</h3>
+      <div class="problem">
+        <strong>Before:</strong> Weak digestion, low energy, tired all the time
+      </div>
+      <div class="solution">
+        <strong>After 3 Months:</strong> Stronger metabolism, better digestion, full energy back
+      </div>
+      <div class="results">✓ Living proof</div>
+    </div>
+    
+    <div class="parent-card mother-card">
+      <div class="icon">👩</div>
+      <h3>My Mother</h3>
+      <div class="problem">
+        <strong>Before:</strong> Hormonal imbalance, mood swings, low confidence
+      </div>
+      <div class="solution">
+        <strong>After 3 Months:</strong> Hormonal balance, mood improved, confidence restored
+      </div>
+      <div class="results">✓ Living proof</div>
+    </div>
+  </div>
+</div>
+
+<!-- RESEARCH JOURNEY -->
+<div class="section">
+  <div class="section-title">
+    <span class="section-icon">🔬</span>
+    18 Months of Research
+  </div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-icon">📚</div>
+      <h4>Study</h4>
+      <p>Months 1-4</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon">⚗️</div>
+      <h4>Testing</h4>
+      <p>Months 5-12</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon">🧪</div>
+      <h4>Validation</h4>
+      <p>Months 13-16</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon">✨</div>
+      <h4>Perfect</h4>
+      <p>Months 17-18</p>
+    </div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="big">18</div>
+      <div class="label">Months R&D</div>
+    </div>
+    <div class="stat-card">
+      <div class="big">50+</div>
+      <div class="label">Blends Tested</div>
+    </div>
+    <div class="stat-card">
+      <div class="big">3mo</div>
+      <div class="label">To Results</div>
+    </div>
+    <div class="stat-card">
+      <div class="big">100%</div>
+      <div class="label">Organic</div>
+    </div>
+  </div>
+</div>
+
+<!-- COLOR PHILOSOPHY -->
+<div class="section">
+  <div class="section-title">
+    <span class="section-icon">🎨</span>
+    Our Colors
+  </div>
+  <div class="color-intro">
+    <p>Ruby. Navy. Black. Every color represents our promise: premium, organic, authentic.</p>
+  </div>
+  <div class="color-grid">
+    <div class="color-card ruby">
+      <div class="color-swatch"></div>
+      <h3>Ruby Red</h3>
+      <p><strong>Vitality & Life</strong></p>
+      <p style="margin-top:6px;font-size:10px;">The color of life itself. Vibrant. Natural. Alive.</p>
+    </div>
+
+    <div class="color-card navy">
+      <div class="color-swatch"></div>
+      <h3>Navy Blue</h3>
+      <p><strong>Trust & Quality</strong></p>
+      <p style="margin-top:6px;font-size:10px;">The color of wisdom and premium quality.</p>
+    </div>
+
+    <div class="color-card black">
+      <div class="color-swatch"></div>
+      <h3>Black Elegance</h3>
+      <p><strong>Sophistication & Purity</strong></p>
+      <p style="margin-top:6px;font-size:10px;">The finest things in life. Pure luxury.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="section">
+  <div class="section-title">
+    <span class="section-icon">🍃</span>
+    The Ruby Collection
+  </div>
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-emoji">🔴</div>
+      <h3>Ruby Detox Tea</h3>
+      <p class="product-desc">Premium hibiscus blend. For stronger metabolism, better digestion, natural energy. What my father needed.</p>
+      <div class="product-benefits">✓ Metabolism ✓ Digestion ✓ Energy</div>
+    </div>
+    <div class="product-card">
+      <div class="product-emoji">💙</div>
+      <h3>Ruby Calm Tea</h3>
+      <p class="product-desc">Premium calming blend. For hormonal balance, improved mood, inner peace. What my mother needed.</p>
+      <div class="product-benefits">✓ Balance ✓ Mood ✓ Peace</div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA BUTTON - PLACED HERE IN NORMAL FLOW -->
+<div class="cta-box">
+  <h3>Ready to Order?</h3>
+  <p>Start your wellness journey today</p>
+  <a href="https://wa.me/917799733755?text=Hi%20Eshwar,%20I%20want%20to%20order%20R-Herbal%20Tea" class="cta-button">Order on WhatsApp</a>
+</div>
+
+<!-- CREDIBILITY -->
+<div class="section">
+  <div class="section-title">
+    <span class="section-icon">✓</span>
+    Our Promise
+  </div>
+  <div class="credibility">
+    <h4>Why Trust Us</h4>
+    <ul>
+      <li>18 months of rigorous research</li>
+      <li>Tested on my own family first</li>
+      <li>100% organic ingredients</li>
+      <li>Lab-tested every batch</li>
+      <li>Results in 3 months</li>
+      <li>Zero artificial additives</li>
+      <li>Directly sourced from organic farms</li>
+      <li>Premium quality always</li>
+    </ul>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="contact">
+  <h3>Connect With Me</h3>
+  <div class="contact-flex">
+    <div class="contact-item">
+      <strong>WhatsApp:</strong><br>
+      <a href="https://wa.me/917799733755?text=Hi%20Eshwar,%20I%20want%20to%20learn%20more%20about%20R-Herbal%20Tea">+91 7799733755</a>
+    </div>
+    <div class="contact-item">
+      <strong>Instagram:</strong><br>
+      <a href="https://www.instagram.com/realherbaltea/">@realherbaltea</a>
+    </div>
+    <div class="contact-item">
+      <strong>Location:</strong><br>
+      Hyderabad, India
+    </div>
+    <div class="contact-item" style="margin-top:10px;font-size:10px;color:#666;">
+      Message me directly. I reply personally to every inquiry.
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 R-Herbal Tea | Eshwar Chitte</p>
+  <p>100% Organic • Lab Tested • Premium • Authentic</p>
+</footer>
+
+</main>
+
+</body>
+</html>
